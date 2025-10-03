@@ -8,10 +8,10 @@
   "description": "Node.js client for Treasure Data",
   "dependencies": {
     "core-js": "^3.6.4",
-    "jsdoc": "^3.5.5",
+    "jsdoc": "^4.0.4",
     "merge": "^2.1.1",
     "nock": "^9.0.0",
-    "request": "^2.88.2"
+    "axios": "^1.12.2"
   },
   "repository": {
     "type": "git",
