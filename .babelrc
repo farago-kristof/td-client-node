@@ -3,8 +3,10 @@
     [
       "@babel/preset-env",
       {
-        "useBuiltIns": "entry"
+        "targets": { "node": "12" },  // or "current" for Node 22+
+        "useBuiltIns": false
       }
     ]
-  ]
+  ],
+  "plugins": ["@babel/transform-runtime"]
 }
